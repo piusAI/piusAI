@@ -160,7 +160,7 @@ DirectX 11· C++ · HLSL · Unreal RDG · Chaos Physics까지 기술 영역을 �
 
 ### 02. Project SHATTER7 — Unreal Engine Destruction & Technical Art
 
-<img src="Thumnail/ProjectShatter7.png" width="700" alt="Project SHATTER7">
+<img src="Thumnail/Shatter7.png" width="700" alt="Project SHATTER7">
 
 **2026.12 ~ 진행 중 | 2027년 2월 데모 공개 목표**
 
