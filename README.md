@@ -158,26 +158,28 @@ DirectX 11· C++ · HLSL · Unreal RDG · Chaos Physics까지 기술 영역을 �
 - 레벨 디자이너를 위한 Houdini HDA 파이프라인 구축, 반복 제작·테스트 효율 개선
 - 실제 게임 프로젝트의 개발·협업·데모 배포
 
+### 02. Project SHATTER7 — Unreal Engine Destruction & Technical Art
 
-### 02. Project Re;Hue — Unreal Engine Action & Technical Art
-[🎞️ 초기 개발 영상](https://youtu.be/py8AtDtcPaM)
+<img src="Thumnail/ProjectShatter7.png" width="700" alt="Project SHATTER7">
 
-<img src="Thumnail/ProjectRH.png" width="700" alt="Project Re;Hue">
-**2026.11 ~ 진행 중 | 2027년 3월 Steam 출시 계획**
+**2026.12 ~ 진행 중 | 2027년 2월 데모 공개 목표**
 
 `Unreal Engine 5` `C++` `HLSL` `Niagara` `Houdini` `Chaos` `VARCO 3D`
 
-**전쟁 이후 남겨진 상실의 기억을 마주하고, 잃어버린 색을 되찾는 추억으로 채워주는 쿼터뷰 액션 게임**
+**물리 기반 환경 파괴와 실시간 VFX를 중심으로 다양한 재질과 구조물을 파괴하는 1인칭 샌드박스 게임**
 
-칼 공격과 패링으로 악령을 정화하고, 흑백으로 잠식된 공간에 색(Hue)을 되돌려 기억을 되찾는다
+타격 위치, 방향, 충격량 및 재질에 따라 달라지는 물리적 파괴와 시각적 피드백을 구현한다.
 
-- Gameplay: 칼 공격, 패링, 경직 및 마무리 공격 중심의 전투 시스템 설계
-- Rendering / Shader: Material / HLSL 기반 흑백 잠식 및 Hue 색채 복원 효과
-- Technical VFX: Niagara 기반 검 공명, 타격 피드백 및 악령 분해 연출
-- Destruction: VARCO 3D 물리 파츠 활용 및 Houdini Fracture / Chaos 기반 파괴 시스템 검토
-- Animation: [VARCO 3D → Maya → Unreal Engine](https://youtu.be/6giy8WyuEvI) 애니메이션 에셋 검수 및 엔진 연동
-- Optimization: Unreal Insights 및 CPU/GPU Profiling 기반 성능 검증 계획
-※ 전투·셰이더·물리 파괴 시스템은 개발 예정 항목이며, 구현 범위는 프로토타입 검증 결과에 따라 조정
+- **Destruction Pipeline:** Houdini Fracture / Clustering / HDA 기반 파괴 에셋 제작 및 Geometry Collection 연동
+- **Chaos Physics:** Physics Field / Constraint / Strain 기반 실시간 파괴 및 물리적 상호작용
+- **Technical VFX:** Niagara Custom Module 및 Chaos Break / Collision Event 기반 재질별 타격·파괴 VFX
+- **Rendering / Shader:** Material / HLSL 기반 표면 균열, 충격 흔적 및 실시간 파괴 관련 시각 효과
+- **Technical Tools:** C++ / Houdini HDA 기반 파괴 에셋 제작 및 설정 자동화
+- **Animation:** [VARCO 3D → Maya → Unreal Engine](https://youtu.be/6giy8WyuEvI) 애니메이션 에셋 검수 및 엔진 연동 경험 활용
+- **Optimization:** Chaos / Niagara Hybrid Destruction 및 Unreal Insights 기반 CPU/GPU 성능 분석
+
+※ 물리 파괴·VFX·Shader 시스템은 개발 예정 항목이며, 구현 범위는 프로토타입 검증 결과에 따라 조정.
+
 
 
 ### 03. Q-Pop Girl — Steam Release
